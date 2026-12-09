@@ -2,6 +2,13 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Household systems map
+
+rack is one of the household's systems. Who owns which fact, how the systems
+talk, and what rack must never do: the Household systems map,
+https://claude.ai/artifact/EjP2MSvovHUynzgsPJhGEp. Read it before changing what
+this repo does; when its job changes, the map changes in the same step.
+
 ## Status
 
 Working end-to-end: identify a part, file a slot from several photos at once, find/edit/move items, and maintain containers — register, rename, rescale, delete, and print QR labels (with per-container scale + printed-state tracking).
